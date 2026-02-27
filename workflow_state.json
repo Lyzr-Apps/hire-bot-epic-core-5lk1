@@ -1,0 +1,107 @@
+{
+  "workflow_name": "TalentFlow AI",
+  "status": "complete",
+  "agents": {
+    "sourcing_agent": {
+      "agent_id": "69a1ba5eddd8356cffb794c5",
+      "name": "Candidate Sourcing Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/candidate_sourcing_agent_response.json"
+    },
+    "matching_agent": {
+      "agent_id": "69a1ba5ff2417c8ef5b3870a",
+      "name": "Candidate Matching Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/candidate_matching_agent_response.json"
+    },
+    "evaluation_agent": {
+      "agent_id": "69a1ba5fddd8356cffb794c7",
+      "name": "Candidate Evaluation Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/candidate_evaluation_agent_response.json"
+    },
+    "scheduler_agent": {
+      "agent_id": "69a1ba788bb3a2f2a7fbee85",
+      "name": "Interview Scheduler Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "has_tools": true,
+      "tools": ["GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_DELETE_EVENT", "GOOGLECALENDAR_LIST_CALENDARS", "GOOGLECALENDAR_FIND_EVENT"],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/interview_scheduler_agent_response.json"
+    },
+    "analysis_agent": {
+      "agent_id": "69a1ba6063cead3f400eb1c5",
+      "name": "Interview Analysis Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/interview_analysis_agent_response.json"
+    },
+    "compensation_agent": {
+      "agent_id": "69a1ba601ceead1a00d44bd8",
+      "name": "Compensation Negotiation Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/compensation_negotiation_agent_response.json"
+    },
+    "recommendation_agent": {
+      "agent_id": "69a1ba61826ad862d45158e1",
+      "name": "Hiring Recommendation Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/hiring_recommendation_agent_response.json"
+    }
+  },
+  "agent_ids": [
+    "69a1ba5eddd8356cffb794c5",
+    "69a1ba5ff2417c8ef5b3870a",
+    "69a1ba5fddd8356cffb794c7",
+    "69a1ba788bb3a2f2a7fbee85",
+    "69a1ba6063cead3f400eb1c5",
+    "69a1ba601ceead1a00d44bd8",
+    "69a1ba61826ad862d45158e1"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a1ba6063cead3f400eb1c5",
+  "description": "Analyzes interview transcripts/notes and generates structured, unbiased evaluation reports covering technical ability, communication, problem-solving, and cultural alignment",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "recommendation": "string",
+    "dimension_scores": [
+      {
+        "dimension": "string",
+        "score": "number",
+        "evidence": "string"
+      }
+    ],
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "follow_up_questions": [
+      "string"
+    ],
+    "detailed_analysis": "string"
+  },
+  "example_response": {
+    "overall_score": 0,
+    "recommendation": "sample string",
+    "dimension_scores": [
+      {
+        "dimension": "sample string",
+        "score": 0,
+        "evidence": "sample string"
+      }
+    ],
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "detailed_analysis": "sample string"
+  }
+}

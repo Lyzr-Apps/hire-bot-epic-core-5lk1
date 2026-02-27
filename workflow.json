@@ -1,0 +1,84 @@
+{
+  "workflow_name": "TalentFlow AI",
+  "description": "A comprehensive recruitment assistant system with 7 specialized agents covering the full hiring pipeline from candidate sourcing to final hiring recommendation.",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Recruiter Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "sourcing_agent",
+      "type": "Agent",
+      "label": "Candidate Sourcing Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba5eddd8356cffb794c5",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "matching_agent",
+      "type": "Agent",
+      "label": "Candidate Matching Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba5ff2417c8ef5b3870a",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "evaluation_agent",
+      "type": "Agent",
+      "label": "Candidate Evaluation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba5fddd8356cffb794c7",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "scheduler_agent",
+      "type": "Agent",
+      "label": "Interview Scheduler Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba788bb3a2f2a7fbee85",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "analysis_agent",
+      "type": "Agent",
+      "label": "Interview Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba6063cead3f400eb1c5",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    {
+      "id": "compensation_agent",
+      "type": "Agent",
+      "label": "Compensation Negotiation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba601ceead1a00d44bd8",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "recommendation_agent",
+      "type": "Agent",
+      "label": "Hiring Recommendation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1ba61826ad862d45158e1",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "sourcing_agent" },
+    { "source": "sourcing_agent", "target": "matching_agent" },
+    { "source": "matching_agent", "target": "evaluation_agent" },
+    { "source": "evaluation_agent", "target": "scheduler_agent" },
+    { "source": "scheduler_agent", "target": "analysis_agent" },
+    { "source": "analysis_agent", "target": "compensation_agent" },
+    { "source": "compensation_agent", "target": "recommendation_agent" }
+  ]
+}

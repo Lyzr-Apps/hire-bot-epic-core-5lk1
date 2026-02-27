@@ -1,0 +1,50 @@
+{
+  "agent_name": "Hiring Recommendation Agent",
+  "agent_id": "69a1ba61826ad862d45158e1",
+  "description": "Synthesizes all candidate data across sourcing, matching, evaluation, interview analysis, and compensation stages to produce a comprehensive hire/no-hire recommendation with confidence score and justification",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendation": "string",
+    "confidence_score": "number",
+    "composite_score": "number",
+    "dimension_scores": [
+      {
+        "dimension": "string",
+        "score": "number",
+        "weight": "string",
+        "evidence": "string"
+      }
+    ],
+    "reasons_to_hire": [
+      "string"
+    ],
+    "risks_and_concerns": [
+      "string"
+    ],
+    "conditions": "string",
+    "detailed_justification": "string"
+  },
+  "example_response": {
+    "recommendation": "sample string",
+    "confidence_score": 0,
+    "composite_score": 0,
+    "dimension_scores": [
+      {
+        "dimension": "sample string",
+        "score": 0,
+        "weight": "sample string",
+        "evidence": "sample string"
+      }
+    ],
+    "reasons_to_hire": [
+      "sample string"
+    ],
+    "risks_and_concerns": [
+      "sample string"
+    ],
+    "conditions": "sample string",
+    "detailed_justification": "sample string"
+  }
+}

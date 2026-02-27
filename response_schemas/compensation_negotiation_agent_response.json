@@ -1,0 +1,66 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a1ba601ceead1a00d44bd8",
+  "description": "Generates competitive offer recommendations within defined budget constraints, models negotiation scenarios, and provides data-backed talking points for salary discussions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_offer": {
+      "base_salary": "number",
+      "bonus_percentage": "number",
+      "equity_value": "number",
+      "total_compensation": "number",
+      "market_positioning": "string"
+    },
+    "negotiation_scenarios": [
+      {
+        "scenario_name": "string",
+        "base_salary": "number",
+        "total_comp": "number",
+        "talking_points": [
+          "string"
+        ]
+      }
+    ],
+    "market_benchmarks": {
+      "percentile_25": "number",
+      "percentile_50": "number",
+      "percentile_75": "number",
+      "data_source": "string"
+    },
+    "risks": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "recommended_offer": {
+      "base_salary": 0,
+      "bonus_percentage": 0,
+      "equity_value": 0,
+      "total_compensation": 0,
+      "market_positioning": "sample string"
+    },
+    "negotiation_scenarios": [
+      {
+        "scenario_name": "sample string",
+        "base_salary": 0,
+        "total_comp": 0,
+        "talking_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "market_benchmarks": {
+      "percentile_25": 0,
+      "percentile_50": 0,
+      "percentile_75": 0,
+      "data_source": "sample string"
+    },
+    "risks": [
+      "sample string"
+    ],
+    "summary": "sample string"
+  }
+}
